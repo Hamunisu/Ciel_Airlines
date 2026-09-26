@@ -190,7 +190,7 @@ footer {
 .footer_link {
     display: flex;
     width: 100%;
-    gap: 1.25%;
+    gap: 1.5%;
     height: auto;
     align-items: center;
     justify-content: center;
@@ -216,6 +216,7 @@ footer {
 @media (max-width: 640px) {
     .footer_link {
         font-size: 80%;
+        gap: 7%;
     }
 }
 
