@@ -25,4 +25,4 @@ WebAssembly化したRustのコアロジックをJavaScript（フレームワー�
 
 
 ## コピーライト
-© 2026 Hamunisu / Ciel Japan Airlines
+© 2027 Hamunisu / Ciel Japan Airlines
